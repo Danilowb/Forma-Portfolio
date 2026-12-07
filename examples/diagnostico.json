@@ -1,0 +1,37 @@
+{
+  "source": "synthetic-height-map",
+  "before": {
+    "triangles": 1712,
+    "vertices": 5136,
+    "degenerateTriangles": 0,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "components": 1,
+    "duplicateVertexRatio": 0.8345015576323987,
+    "finite": true,
+    "printable": true,
+    "dimensions": {
+      "x": 120,
+      "y": 8,
+      "z": 120
+    }
+  },
+  "after": {
+    "triangles": 1712,
+    "vertices": 850,
+    "degenerateTriangles": 0,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "components": 1,
+    "duplicateVertexRatio": 0,
+    "finite": true,
+    "printable": true,
+    "dimensions": {
+      "x": 120,
+      "y": 8,
+      "z": 120
+    }
+  },
+  "fitsEnder3V3SE": true,
+  "removedTriangles": 0
+}

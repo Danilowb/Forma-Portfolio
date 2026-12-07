@@ -1,0 +1,17 @@
+{
+  "name": "forma-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --maxWorkers=1 --minWorkers=1",
+    "demo": "node --import tsx src/demo.ts"
+  },
+  "dependencies": {
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "tsx": "4.20.6",
+    "vitest": "2.1.9"
+  }
+}
